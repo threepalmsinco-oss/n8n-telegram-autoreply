@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+*.session
+*.session-journal
+*.db
+*.sqlite*
+*.log
+*.zip
+data/
+sessions/
+node_modules/
+__pycache__/
+.venv/
+config.json
+*workflow.json

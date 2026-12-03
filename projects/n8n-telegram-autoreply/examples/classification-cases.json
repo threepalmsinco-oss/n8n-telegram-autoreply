@@ -1,0 +1,14 @@
+{
+  "data_type": "synthetic_acceptance_examples",
+  "description": "Ожидаемое поведение при отсутствии ограничений направления. Это не результаты вызова API. Полная отправка дополнительно зависит от настроек, проверок дублей, лимитов и возраста сообщения.",
+  "cases": [
+    {"text": "Нужно передать документы в Ереван", "expected_category": "send_item", "candidate_for_reply": true},
+    {"text": "Есть кто летит из Москвы в Ереван?", "expected_category": "find_traveler", "candidate_for_reply": true},
+    {"text": "Завтра лечу в Ереван, могу взять посылку", "expected_category": "offer_transport", "candidate_for_reply": false},
+    {"text": "Доставка каждую неделю, пишите в личку", "expected_category": "delivery_service", "candidate_for_reply": false},
+    {"text": "Промокод на курс, подписывайтесь на канал", "expected_category": "advertising", "candidate_for_reply": false},
+    {"text": "Вы выиграли приз! Отправьте код из СМС", "expected_category": "spam", "candidate_for_reply": false},
+    {"text": "Посылка уже приехала, спасибо!", "expected_category": "other", "candidate_for_reply": false},
+    {"text": "Кто-нибудь?", "expected_category": "ambiguous", "candidate_for_reply": false}
+  ]
+}
