@@ -1,4 +1,0 @@
-record_type,user_id,first_name,username,msg_count,sources
-synthetic,1,Демозапись 01,,8,participants|history
-synthetic,2,Демозапись 02,,3,history
-synthetic,3,Демозапись 03,,0,reactions
